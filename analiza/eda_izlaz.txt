@@ -1,0 +1,169 @@
+Broj load fajlova: 1329
+Razliciti headeri: {('Time Stamp', 'Load'): 1329}
+Ukupno redova: 386249
+Redova po fajlu - opis:
+ count    1329.000000
+mean      290.631302
+std        11.272412
+min        39.000000
+25%       288.000000
+50%       290.000000
+75%       294.000000
+max       331.000000
+dtype: float64
+Fajlovi sa neobicnim brojem redova:
+ src
+20180101_load.csv    296
+20180102_load.csv    296
+20180103_load.csv    289
+20180104_load.csv    287
+20180105_load.csv    304
+20180107_load.csv    298
+20180108_load.csv    296
+20180109_load.csv    289
+20180110_load.csv    286
+20180111_load.csv    285
+20180112_load.csv    297
+20180113_load.csv    285
+20180114_load.csv    293
+20180117_load.csv    293
+20180118_load.csv    292
+20180119_load.csv    290
+20180121_load.csv    286
+20180122_load.csv    286
+20180125_load.csv    290
+20180126_load.csv    287
+20180127_load.csv    289
+20180129_load.csv    286
+20180131_load.csv    290
+20180201_load.csv    289
+20180202_load.csv    291
+20180203_load.csv    287
+20180204_load.csv    290
+20180205_load.csv    292
+20180206_load.csv    287
+20180207_load.csv    286
+20180209_load.csv    289
+20180210_load.csv    285
+20180211_load.csv    287
+20180212_load.csv    287
+20180213_load.csv     39
+20180214_load.csv    251
+20180215_load.csv    286
+20180216_load.csv    291
+20180218_load.csv    289
+20180219_load.csv    289
+dtype: int64
+Neparsabilni timestampovi: 0 []
+Ne-numericke/prazne Load vrijednosti: 410 {nan: 410}
+Duplikati timestampova: 116
+Opis Load:
+ count    385839.000000
+mean       2410.495286
+std         532.986192
+min        -150.000000
+25%        2015.505000
+50%        2355.277000
+75%        2665.138000
+max       14498.873000
+Name: val, dtype: float64
+Vrijednosti <=0: 48
+Najmanjih 10: [-150.0, -150.0, -150.0, -150.0, -150.0, -150.0, -150.0, -150.0, -150.0, -150.0]
+Najvecih 10: [14498.873, 13518.52, 13316.372, 12633.855, 11607.537, 11532.008, 11286.493, 11277.086, 11160.929, 11134.909]
+Timestampovi koji nisu na 5-min mrezi: 6029
+['01/01/2018 07:39:27', '01/01/2018 07:41:27', '01/01/2018 08:45:09', '01/01/2018 08:47:15', '01/01/2018 10:56:57', '01/01/2018 10:59:21', '01/01/2018 17:21:21', '01/01/2018 17:23:33', '01/02/2018 10:50:04', '01/02/2018 10:52:16']
+Redovi ciji datum ne odgovara fajlu: 0
+Nedostajuci dani (fajlovi): 9 [datetime.date(2018, 4, 22), datetime.date(2020, 10, 25), datetime.date(2021, 4, 1), datetime.date(2021, 4, 2), datetime.date(2021, 4, 3), datetime.date(2021, 4, 4), datetime.date(2021, 4, 5), datetime.date(2021, 4, 6), datetime.date(2021, 4, 7)]
+Sati bez ijednog mjerenja: 290
+Sati sa <12 mjerenja: 1758
+Najveci satni skokovi:
+ ts
+2020-08-10 11:00:00    1028.838083
+2019-07-18 19:00:00     975.604628
+2019-06-28 07:00:00     895.018333
+2018-08-05 12:00:00     864.174000
+2020-08-27 21:00:00     852.859550
+2018-08-10 23:00:00     844.656833
+2018-09-26 09:00:00     813.810500
+2019-08-21 09:00:00     812.692667
+2020-07-22 19:00:00     811.377310
+2020-08-10 12:00:00     806.356083
+Name: val, dtype: float64
+Najduzi nizovi identicnih uzastopnih 5-min vrijednosti: [70, 19, 17, 14, 8]
+
+================ WEATHER ================
+(32076, 21)
+datetime                str
+temp                float64
+feelslike           float64
+dew                 float64
+humidity            float64
+precip              float64
+precipprob          float64
+preciptype          float64
+snow                float64
+snowdepth           float64
+windgust            float64
+windspeed           float64
+winddir             float64
+sealevelpressure    float64
+cloudcover          float64
+visibility          float64
+solarradiation      float64
+solarenergy         float64
+uvindex               int64
+severerisk          float64
+conditions              str
+dtype: object
+Nedostajuce po koloni (%):
+ datetime              0.00
+temp                  0.61
+feelslike             0.43
+dew                   0.50
+humidity              1.21
+precip                0.14
+precipprob          100.00
+preciptype          100.00
+snow                  0.00
+snowdepth             0.00
+windgust             70.77
+windspeed             0.37
+winddir               0.12
+sealevelpressure      1.19
+cloudcover            0.04
+visibility            0.27
+solarradiation       59.61
+solarenergy          59.61
+uvindex               0.00
+severerisk          100.00
+conditions            0.36
+dtype: float64
+Neparsabilni: 0
+Duplikati: 28 [Timestamp('2018-02-07 00:00:00'), Timestamp('2018-02-07 00:00:00'), Timestamp('2018-03-18 01:00:00'), Timestamp('2018-03-18 01:00:00'), Timestamp('2018-10-03 19:00:00'), Timestamp('2018-10-03 19:00:00'), Timestamp('2018-10-22 10:00:00'), Timestamp('2018-10-22 10:00:00'), Timestamp('2018-11-04 01:00:00'), Timestamp('2018-11-04 01:00:00')]
+Nedostajuci sati: 64 [Timestamp('2018-01-14 17:00:00'), Timestamp('2018-01-14 21:00:00'), Timestamp('2018-02-17 12:00:00'), Timestamp('2018-02-22 06:00:00'), Timestamp('2018-03-09 05:00:00'), Timestamp('2018-03-11 02:00:00'), Timestamp('2018-03-15 06:00:00'), Timestamp('2018-03-30 12:00:00'), Timestamp('2018-04-05 17:00:00'), Timestamp('2018-04-17 19:00:00'), Timestamp('2018-05-03 16:00:00'), Timestamp('2018-05-06 11:00:00'), Timestamp('2018-05-19 09:00:00'), Timestamp('2018-07-27 20:00:00'), Timestamp('2018-08-14 10:00:00'), Timestamp('2018-08-25 22:00:00'), Timestamp('2018-09-03 07:00:00'), Timestamp('2018-09-19 13:00:00'), Timestamp('2018-10-04 01:00:00'), Timestamp('2018-11-10 18:00:00'), Timestamp('2018-12-08 21:00:00'), Timestamp('2019-01-05 16:00:00'), Timestamp('2019-03-03 02:00:00'), Timestamp('2019-03-03 08:00:00'), Timestamp('2019-03-10 02:00:00'), Timestamp('2019-03-23 12:00:00'), Timestamp('2019-04-04 16:00:00'), Timestamp('2019-04-19 17:00:00'), Timestamp('2019-06-12 22:00:00'), Timestamp('2019-06-27 10:00:00')]
+Nisu na punom satu: 0
+                    count         mean  ...        75%          max
+temp              31879.0  3499.407039  ...    22.3000  55555537.20
+feelslike         31938.0    12.504900  ...    22.3000        41.30
+dew               31917.0     5.853849  ...    15.5000        25.20
+humidity          31688.0    62.142451  ...    78.2225       999.00
+precip            32030.0     0.154227  ...     0.0000        34.29
+precipprob            0.0          NaN  ...        NaN          NaN
+preciptype            0.0          NaN  ...        NaN          NaN
+snow              32076.0     0.018099  ...     0.0000        10.67
+snowdepth         32076.0     0.930472  ...     0.0000       251.99
+windgust           9376.0    39.059759  ...    44.6000        96.90
+windspeed         31957.0    12.365194  ...    16.3000        52.30
+winddir           32038.0   190.203415  ...   294.0000       360.00
+sealevelpressure  31695.0  1017.045704  ...  1022.3000      1044.10
+cloudcover        32063.0    51.227081  ...    92.6000       100.00
+visibility        31988.0    14.557984  ...    15.9000        15.90
+solarradiation    12956.0   291.415560  ...   483.0000      1090.00
+solarenergy       12956.0     1.048240  ...     1.7000         3.90
+uvindex           32076.0     1.166355  ...     1.0000        10.00
+severerisk            0.0          NaN  ...        NaN          NaN
+
+[19 rows x 8 columns]
+conditions: {'Partially cloudy': 13039, 'Clear': 9299, 'Overcast': 6536, 'Rain, Overcast': 2001, 'Rain, Partially cloudy': 769, 'Snow, Overcast': 175, 'Snow, Partially cloudy': 130, 'Rain': 9, 'Snow': 2}
+preciptype: {}
+Raspon load: 2018-01-01 00:00:00 2021-08-30 23:55:00  Raspon weather: 2018-01-01 00:00:00 2021-08-30 23:00:00

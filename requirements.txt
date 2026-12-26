@@ -1,0 +1,8 @@
+Flask==3.1.3
+holidays==0.110
+numpy==2.5.5
+pandas==3.1.2
+torch==2.15.0+cpu
+# samo za generisanje izvjestaja (izvestaj/generisi_izvestaj.py) i analize:
+matplotlib
+python-docx

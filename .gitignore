@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Baza se pravi uvozom CSV datoteka (sloj baze = database/schema.sql)
+data/*.db
+data/*.db-wal
+data/*.db-shm
+
+# Izvozi prognoza (nastaju radom aplikacije)
+exports/*
+!exports/.gitkeep
+
+# Modeli: cuva se samo finalni model (dodaje se eksplicitno sa git add -f)
+models/*
+!models/.gitkeep
+
+# Privremeni fajlovi izvjestaja
+izvestaj/~$*
